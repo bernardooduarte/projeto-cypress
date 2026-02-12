@@ -1,0 +1,15 @@
+name: Testes E2E Cypress
+
+on: [push]
+
+jobs:
+  cypress-run:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Checkout (Baixar o código)
+        uses: actions/checkout@v4
+
+      - name: Cypress Run (Rodar os testes)
+        uses: cypress-io/github-action@v6
+        with:
+          browser: chrome
